@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raushan — Founder & Technical Head, ZINMATT</title>
+<meta name="description" content="Raushan — Founder & Technical Head at ZINMATT. Website development, SEO, automation, WordPress and digital marketing.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Reusable hand-drawn SVG filter -->
+<svg width="0" height="0" style="position:absolute">
+  <filter id="rough">
+    <feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="3" result="noise" seed="7"></feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="7"></feDisplacementMap>
+  </filter>
+  <filter id="rough-strong">
+    <feTurbulence type="fractalNoise" baseFrequency="0.02" numOctaves="2" result="noise" seed="12"></feTurbulence>
+    <feDisplacementMap in="SourceGraphic" in2="noise" scale="12"></feDisplacementMap>
+  </filter>
+</svg>
+
+<!-- Custom pencil cursor -->
+<div class="cursor" id="cursor">
+  <svg viewBox="0 0 40 40" width="32" height="32">
+    <path d="M6 34 L24 6 L34 12 L16 34 Z" fill="#0D0D12" stroke="#FFFFFF" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M22 9 L30 15" stroke="#FFFFFF" stroke-width="2"/>
+    <circle cx="7" cy="33" r="2" fill="#FF5EA8"/>
+  </svg>
+</div>
+
+<!-- Loading screen -->
+<div class="loader" id="loader">
+  <svg viewBox="0 0 300 150" class="loader-svg">
+    <path id="loaderPath" d="M20,90 Q40,20 90,50 T160,40 Q210,20 230,80 Q250,120 190,120 Q120,130 80,110 Q40,95 20,90 Z"
+          fill="none" stroke="#8A5CF6" stroke-width="4" stroke-linecap="round"/>
+    <text x="60" y="80" class="loader-text" font-family="Caveat" font-size="34" fill="#FFFFFF">Raushan</text>
+  </svg>
+  <p class="loader-percent" id="loaderPercent">0%</p>
+  <p class="loader-caption">sketching the page...</p>
+</div>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand">Raushan<span class="dot">.</span></a>
+  <nav class="nav-links">
+    <a href="#about">About</a>
+    <a href="#journey">Journey</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#services">Services</a>
+    <a href="#contact" class="nav-cta">Say Hello</a>
+  </nav>
+  <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+</header>
+
+<main id="top">
+
+  <!-- ============================================================
+       SECTION 1 — HERO
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <div class="doodles" aria-hidden="true">
+      <svg class="doodle star star-1" viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="none" stroke="#FFD54F" stroke-width="2"/></svg>
+      <svg class="doodle star star-2" viewBox="0 0 40 40"><path d="M20 2 L24 16 L38 20 L24 24 L20 38 L16 24 L2 20 L16 16 Z" fill="none" stroke="#5AB9FF" stroke-width="2"/></svg>
+      <svg class="doodle arrow arrow-1" viewBox="0 0 100 60"><path d="M4 40 Q40 4 90 20" fill="none" stroke="#8A5CF6" stroke-width="3" stroke-linecap="round"/><path d="M76 12 L92 20 L80 32" fill="none" stroke="#8A5CF6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <svg class="doodle plane" viewBox="0 0 60 60"><path d="M4 30 L54 8 L34 30 L54 52 Z" fill="none" stroke="#FF5EA8" stroke-width="2.5" stroke-linejoin="round"/></svg>
+    </div>
+
+    <svg class="hero-scene" id="heroScene" viewBox="0 0 620 420">
+      <!-- desk -->
+      <path class="draw-path" d="M40 340 L580 340" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+      <path class="draw-path" d="M70 340 L70 400 M550 340 L550 400" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+      <!-- laptop -->
+      <path class="draw-path" d="M220 300 L220 240 L400 240 L400 300 Z" stroke="#5AB9FF" stroke-width="3" fill="none"/>
+      <path class="draw-path" d="M200 300 L420 300 L440 330 L180 330 Z" stroke="#5AB9FF" stroke-width="3" fill="none"/>
+      <path class="draw-path" d="M250 265 L370 265 M250 280 L340 280" stroke="#5AB9FF" stroke-width="2" fill="none"/>
+      <!-- mug -->
+      <path class="draw-path" d="M460 300 Q460 330 490 330 Q520 330 520 300 L520 280 L460 280 Z" stroke="#FFD54F" stroke-width="3" fill="none"/>
+      <path class="draw-path" d="M520 292 Q540 292 540 305 Q540 318 520 316" stroke="#FFD54F" stroke-width="3" fill="none"/>
+      <!-- plant -->
+      <path class="draw-path" d="M120 300 L110 330 L150 330 L140 300 Z" stroke="#5CF6A4" stroke-width="3" fill="none"/>
+      <path class="draw-path" d="M130 300 Q110 260 90 270 M130 300 Q150 250 170 260 M130 300 Q130 240 130 220" stroke="#5CF6A4" stroke-width="3" fill="none"/>
+      <!-- books -->
+      <path class="draw-path" d="M60 300 L60 330 L100 330 L100 300 Z M70 300 L70 330 M85 300 L85 330" stroke="#FF5EA8" stroke-width="2.5" fill="none"/>
+      <!-- figure sketch (simple seated silhouette, non-photographic doodle) -->
+      <circle class="draw-path" cx="310" cy="150" r="34" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+      <path class="draw-path" d="M250 240 Q260 180 310 184 Q360 180 370 240" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+      <path class="draw-path" d="M280 220 L250 240 M340 220 L370 240" stroke="#FFFFFF" stroke-width="3" fill="none"/>
+    </svg>
+
+    <div class="hero-copy">
+      <p class="handwrite" id="heroLine1">Hello,</p>
+      <h1 class="handwrite big" id="heroLine2">I&rsquo;m Raushan</h1>
+      <p class="hero-role" id="heroRole">Founder&nbsp;•&nbsp;Technical Head&nbsp;•&nbsp;Digital Marketer&nbsp;•&nbsp;Developer</p>
+      <p class="hero-sub" id="heroSub">I run ZINMATT — building websites, ranking them, running the ads, and automating everything in between.</p>
+      <div class="hero-actions" id="heroActions">
+        <a href="#projects" class="btn btn-primary">See My Work</a>
+        <a href="#contact" class="btn btn-outline">Let&rsquo;s Talk</a>
+      </div>
+      <div class="hero-socials" id="heroSocials">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true"><span></span>scroll</div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 2 — ABOUT (notebook)
+  ============================================================ -->
+  <section class="about notebook" id="about">
+    <div class="paper-fold" aria-hidden="true"></div>
+    <div class="section-label"><span>02</span> About Me</div>
+
+    <div class="about-grid">
+      <div class="photo-frame reveal-up">
+        <div class="frame-inner">
+          <span class="monogram">R</span>
+        </div>
+        <span class="tape tape-1"></span>
+        <span class="tape tape-2"></span>
+      </div>
+
+      <div class="about-note reveal-up">
+        <p class="hand-note">
+          I&rsquo;m Raushan — Founder and Technical Head at ZINMATT. I started out writing
+          code, then kept pulling on the thread: SEO to get the code found, ads to get
+          it seen faster, automation so none of it depends on me refreshing a dashboard
+          every morning.
+        </p>
+        <p class="hand-note">
+          Today I run the technical and marketing side of ZINMATT end to end —
+          from the first line of HTML to the last rupee of ad spend.
+        </p>
+      </div>
+    </div>
+
+    <div class="timeline reveal-up">
+      <div class="timeline-item">
+        <span class="tl-dot"></span>
+        <h4>Education</h4>
+        <p>Self-directed, project-first learning — every skill below was learned by
+           shipping something real with it, not just studying it.</p>
+      </div>
+      <svg class="hand-arrow" viewBox="0 0 120 40"><path d="M4 20 Q60 0 116 20" fill="none" stroke="#8A5CF6" stroke-width="2.5"/><path d="M104 12 L116 20 L104 28" fill="none" stroke="#8A5CF6" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <div class="timeline-item">
+        <span class="tl-dot"></span>
+        <h4>Experience</h4>
+        <p>Built and ran ZINMATT — client websites, SEO campaigns, paid media, and the
+           automation stitching it all together.</p>
+      </div>
+      <svg class="hand-arrow" viewBox="0 0 120 40"><path d="M4 20 Q60 40 116 20" fill="none" stroke="#8A5CF6" stroke-width="2.5"/><path d="M104 12 L116 20 L104 28" fill="none" stroke="#8A5CF6" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <div class="timeline-item">
+        <span class="tl-dot"></span>
+        <h4>Today</h4>
+        <p>Technical Head — the person who builds it, ranks it, runs the ads,
+           and automates the reporting so clients just see results.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 3 — JOURNEY (roadmap)
+  ============================================================ -->
+  <section class="journey" id="journey">
+    <div class="section-label light"><span>03</span> My Journey</div>
+    <svg class="road-svg" id="roadSvg" viewBox="0 0 1000 900" preserveAspectRatio="none">
+      <path id="roadPath" d="M500 0 C 200 100, 800 200, 500 300 S 200 450, 500 500 S 800 650, 500 750 S 300 850, 500 900"
+            fill="none" stroke="#2A2A35" stroke-width="26" stroke-linecap="round"/>
+      <path id="roadPathLine" d="M500 0 C 200 100, 800 200, 500 300 S 200 450, 500 500 S 800 650, 500 750 S 300 850, 500 900"
+            fill="none" stroke="#FFD54F" stroke-width="3" stroke-dasharray="14 14"/>
+    </svg>
+
+    <ol class="milestones">
+      <li class="milestone" data-side="left"><span class="ms-icon">✎</span><h4>Started Learning to Code</h4><p>Late nights, broken layouts, and the first "it finally works."</p></li>
+      <li class="milestone" data-side="right"><span class="ms-icon">🌐</span><h4>First Website Went Live</h4><p>Shipped a real site for a real client — and got hooked on the feeling.</p></li>
+      <li class="milestone" data-side="left"><span class="ms-icon">🔍</span><h4>Went Deep on SEO</h4><p>Realised a great site nobody finds is just an expensive PDF.</p></li>
+      <li class="milestone" data-side="right"><span class="ms-icon">📈</span><h4>Scaled Into Digital Marketing</h4><p>Added Meta and Google Ads to close the loop between traffic and revenue.</p></li>
+      <li class="milestone" data-side="left"><span class="ms-icon">⚙️</span><h4>Discovered Automation</h4><p>Started replacing repetitive manual reporting with workflows that run themselves.</p></li>
+      <li class="milestone" data-side="right"><span class="ms-icon">🤖</span><h4>Brought AI Into the Workflow</h4><p>Used AI tools to speed up research, content and QA without cutting corners.</p></li>
+      <li class="milestone" data-side="left"><span class="ms-icon">🏢</span><h4>Became Technical Head at ZINMATT</h4><p>Took ownership of the full technical and marketing stack.</p></li>
+      <li class="milestone" data-side="right"><span class="ms-icon">🎯</span><h4>Current Goal</h4><p>Growing ZINMATT into a full-service growth studio — build, rank, run, automate.</p></li>
+    </ol>
+  </section>
+
+  <!-- ============================================================
+       SECTION 4 — SKILLS (sticky notes / toolbox)
+  ============================================================ -->
+  <section class="skills" id="skills">
+    <div class="section-label"><span>04</span> Skills — The Toolbox</div>
+    <div class="notes-grid">
+      <div class="sticky-note n1"><h4>HTML</h4><p>Semantic, accessible structure.</p></div>
+      <div class="sticky-note n2"><h4>CSS</h4><p>Layouts, animation, responsive design.</p></div>
+      <div class="sticky-note n3"><h4>JavaScript</h4><p>Interactivity, front-end logic.</p></div>
+      <div class="sticky-note n4"><h4>PHP</h4><p>Server-side logic for custom builds.</p></div>
+      <div class="sticky-note n5"><h4>WordPress</h4><p>Custom themes, client-ready builds.</p></div>
+      <div class="sticky-note n1"><h4>SEO</h4><p>Technical, on-page, and off-page.</p></div>
+      <div class="sticky-note n2"><h4>Elementor</h4><p>Fast, flexible page building.</p></div>
+      <div class="sticky-note n3"><h4>GSAP</h4><p>Motion and scroll storytelling.</p></div>
+      <div class="sticky-note n4"><h4>Python</h4><p>Scripts, scraping, automation.</p></div>
+      <div class="sticky-note n5"><h4>Automation</h4><p>Connecting tools so they run themselves.</p></div>
+      <div class="sticky-note n1"><h4>Google Analytics</h4><p>Measuring what actually matters.</p></div>
+      <div class="sticky-note n2"><h4>Tag Manager</h4><p>Clean, reliable event tracking.</p></div>
+      <div class="sticky-note n3"><h4>Cloudflare</h4><p>Speed, DNS, and security.</p></div>
+      <div class="sticky-note n4"><h4>Hostinger</h4><p>Hosting and deployment.</p></div>
+      <div class="sticky-note n5"><h4>GitHub</h4><p>Version control and collaboration.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 5 — PROJECTS (sketchbook desk)
+  ============================================================ -->
+  <section class="projects" id="projects">
+    <div class="section-label light"><span>05</span> Projects — From the Desk</div>
+    <div class="project-desk">
+
+      <article class="sketchbook">
+        <div class="sketchbook-cover">
+          <h3>ZINMATT Growth Engine</h3>
+          <span class="sb-tag">Internal Tool</span>
+        </div>
+        <div class="sketchbook-inside">
+          <p class="sb-tech">PHP · JavaScript · Google Analytics API · Automation</p>
+          <p class="sb-desc">An internal dashboard that pulls SEO rankings, ad performance,
+            and analytics into a single live report — replacing four separate logins
+            with one screen.</p>
+          <div class="sb-links"><a href="#">GitHub</a><a href="#">Live Demo</a></div>
+        </div>
+      </article>
+
+      <article class="sketchbook">
+        <div class="sketchbook-cover">
+          <h3>Local Visibility Kit</h3>
+          <span class="sb-tag">Template System</span>
+        </div>
+        <div class="sketchbook-inside">
+          <p class="sb-tech">WordPress · Elementor · SEO · Google My Business</p>
+          <p class="sb-desc">A repeatable WordPress + GMB launch kit for local service
+            businesses — built once, optimized for local search, and ready to deploy
+            in days instead of weeks.</p>
+          <div class="sb-links"><a href="#">GitHub</a><a href="#">Live Demo</a></div>
+        </div>
+      </article>
+
+      <article class="sketchbook">
+        <div class="sketchbook-cover">
+          <h3>Client Reporting Automation</h3>
+          <span class="sb-tag">Automation</span>
+        </div>
+        <div class="sketchbook-inside">
+          <p class="sb-tech">Python · Pabbly · Google Ads &amp; Analytics APIs</p>
+          <p class="sb-desc">A scheduled workflow that pulls ad and traffic data every
+            week and delivers a formatted client report automatically — zero manual
+            copy-pasting.</p>
+          <div class="sb-links"><a href="#">GitHub</a><a href="#">Live Demo</a></div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 6 — SERVICES (pinned notes)
+  ============================================================ -->
+  <section class="services" id="services">
+    <div class="section-label"><span>06</span> Services</div>
+    <div class="pin-board">
+      <div class="pin-note s1"><span class="pin"></span><h4>Website Development</h4><p>Fast, clean, built-to-convert sites.</p></div>
+      <div class="pin-note s2"><span class="pin"></span><h4>SEO</h4><p>Technical fixes plus content that ranks.</p></div>
+      <div class="pin-note s3"><span class="pin"></span><h4>WordPress</h4><p>Custom themes and Elementor builds.</p></div>
+      <div class="pin-note s4"><span class="pin"></span><h4>Marketing Automation</h4><p>Workflows that replace manual busywork.</p></div>
+      <div class="pin-note s5"><span class="pin"></span><h4>Landing Pages</h4><p>Built and tested to convert traffic.</p></div>
+      <div class="pin-note s1"><span class="pin"></span><h4>Funnels</h4><p>From first click to closed customer.</p></div>
+      <div class="pin-note s2"><span class="pin"></span><h4>Consultation</h4><p>An outside technical &amp; growth perspective.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 7 — TOOLS (workbench)
+  ============================================================ -->
+  <section class="tools" id="tools">
+    <div class="section-label light"><span>07</span> The Workbench</div>
+    <div class="tool-bench">
+      <div class="tool-chip">VS Code</div>
+      <div class="tool-chip">GitHub</div>
+      <div class="tool-chip">Figma</div>
+      <div class="tool-chip">Photoshop</div>
+      <div class="tool-chip">Hostinger</div>
+      <div class="tool-chip">Cloudflare</div>
+      <div class="tool-chip">Google Workspace</div>
+      <div class="tool-chip">Pabbly</div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 8 — ACHIEVEMENTS (framed badges + counters)
+  ============================================================ -->
+  <section class="achievements" id="achievements">
+    <div class="section-label"><span>08</span> Achievements</div>
+    <div class="counters">
+      <div class="counter-card"><span class="count" data-count="40">0</span><span>+</span><p>Projects Delivered</p></div>
+      <div class="counter-card"><span class="count" data-count="15">0</span><span>+</span><p>Tools Mastered</p></div>
+      <div class="counter-card"><span class="count" data-count="3">0</span><span>+</span><p>Years Building ZINMATT</p></div>
+      <div class="counter-card"><span class="count" data-count="100">0</span><span>%</span><p>Hands-on Execution</p></div>
+    </div>
+    <div class="badge-frames">
+      <div class="badge-frame"><span class="badge-icon">🔍</span><h4>SEO Specialist</h4></div>
+      <div class="badge-frame"><span class="badge-icon">⚙️</span><h4>Automation Builder</h4></div>
+      <div class="badge-frame"><span class="badge-icon">🧩</span><h4>WordPress Expert</h4></div>
+      <div class="badge-frame"><span class="badge-icon">📊</span><h4>Growth Marketer</h4></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 9 — CONTACT (letter / envelope)
+  ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="section-label light"><span>09</span> Get In Touch</div>
+
+    <div class="envelope-wrap">
+      <div class="envelope" id="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body"></div>
+      </div>
+
+      <div class="letter" id="letter">
+        <h3>Dear visitor,</h3>
+        <p class="hand-note">If you want to know about me — or ZINMATT — just ask. Drop a
+           message below and I&rsquo;ll write back myself.</p>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <input type="text" id="cName" placeholder="Your name" required>
+            <input type="email" id="cEmail" placeholder="Your email" required>
+          </div>
+          <textarea id="cMessage" rows="3" placeholder="Ask me anything..." required></textarea>
+          <button type="submit" class="btn btn-primary">Send <span class="plane-icon">✈</span></button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-links">
+          <a href="mailto:hello@zinmatt.com">hello@zinmatt.com</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">GitHub</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>© <span id="year"></span> Raushan · ZINMATT</span>
+  <span>Sketched with HTML · CSS · GSAP</span>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://unpkg.com/lenis@1.1.14/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
